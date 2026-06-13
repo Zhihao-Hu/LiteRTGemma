@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LiteRT Gemma 12B</string>
+    <string name="model_download_title">正在下载 Gemma 4 12B 模型</string>
+    <string name="model_download_desc">模型约 6.7 GB，请保持 Wi-Fi 连接</string>
+    <string name="model_init_title">初始化引擎…</string>
+    <string name="hint_input">输入消息…</string>
+    <string name="error_ram">设备可用内存不足，需要至少 12 GB RAM 才能运行此模型</string>
+    <string name="error_model_missing">模型文件未下载完成，请检查网络后重试</string>
+    <string name="channel_download">model_download</string>
+</resources>

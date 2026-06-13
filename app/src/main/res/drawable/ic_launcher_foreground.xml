@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 简化版 AI 芯片图标 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,30 L74,30 L74,78 L34,78 Z M38,34 L70,34 L70,74 L38,74 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,42 L50,42 L50,50 L42,50 Z M58,42 L66,42 L66,50 L58,50 Z M42,58 L50,58 L50,66 L42,66 Z M58,58 L66,58 L66,66 L58,66 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,48 L56,52 L52,56 L48,52 Z" />
+</vector>
